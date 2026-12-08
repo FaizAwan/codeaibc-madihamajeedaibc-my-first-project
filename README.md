@@ -1,2 +1,5 @@
-# codeaibc-madihamajeedaibc-my-first-project
-warehouse by madiha
+# warehouse
+
+Built by **madiha** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/madihamajeedaibc/my-first-project/
